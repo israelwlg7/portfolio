@@ -70,7 +70,7 @@ main a, main p, main h2, main h3, main li { pointer-events: auto; }
 
 /* trabalhos: o texto troca, o notebook gira atrás */
 .trabalhos { height: 560vh; }
-.ficha { position: absolute; left: var(--lado); top: 50%; translate: 0 -50%; width: min(34vw, 460px); visibility: hidden; opacity: 0; transition: opacity 0.35s, visibility 0.35s; }
+.ficha { position: absolute; left: var(--lado); top: 50%; translate: 0 -50%; width: min(36vw, 640px); visibility: hidden; opacity: 0; transition: opacity 0.35s, visibility 0.35s; }
 .ficha.on { visibility: visible; opacity: 1; }
 .ficha h2 { font-size: clamp(40px, 4.7vw, 72px); margin: 10px 0 18px; }
 .ficha .tipo { color: var(--barro); font-weight: 600; }
@@ -93,9 +93,10 @@ main a, main p, main h2, main h3, main li { pointer-events: auto; }
 .abre-sistemas { position: absolute; left: var(--lado); top: max(9vh, 60px); }
 .abre-sistemas h2 { font-size: clamp(34px, 3.4vw, 54px); color: var(--barro); }
 .abre-sistemas p { margin-top: 8px; color: var(--nevoa); }
-.sist { position: absolute; left: var(--lado); top: 54%; translate: 0 -50%; width: min(33vw, 480px); visibility: hidden; opacity: 0; transition: opacity 0.3s, visibility 0.3s; }
+.sist { position: absolute; left: var(--lado); top: 54%; translate: 0 -50%; width: min(36vw, 640px); visibility: hidden; opacity: 0; transition: opacity 0.3s, visibility 0.3s; }
 .sist.on { visibility: visible; opacity: 1; }
 .sist h3 { font-size: clamp(44px, 5.4vw, 88px); }
+.ficha > p, .sist > p { max-width: 480px; }
 .sist p { margin: 16px 0 8px; font-size: clamp(18px, 1.5vw, 22px); line-height: 1.4; }
 
 /* formação */
